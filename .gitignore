@@ -1,0 +1,22 @@
+# CLion-specific files
+.idea/
+cmake-build-*/
+CMakeLists.txt
+*.iml
+
+# Build artifacts
+*.o
+*.exe
+*.out
+*.gch
+*.dSYM/
+*.pdb
+
+# Temporary files
+*~
+*.swp
+*.bak
+*.log
+
+# User-specific configurations
+*.user
